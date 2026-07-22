@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Car Parking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚗 Smart Car Parking System</h1>
+
+    <button onclick="toggleMode()">Dark / Light Mode</button>
+
+    <div class="card">
+        <h2>Vehicle Entry</h2>
+        <input type="text" id="vehicle" placeholder="Enter Vehicle Number">
+        <button onclick="vehicleEntry()">Enter</button>
+        <p id="entry"></p>
+    </div>
+
+    <div class="card">
+        <h2>Slot Monitoring</h2>
+        <p>Available Slots: <span id="slots">10</span></p>
+        <button onclick="parkCar()">Park Car</button>
+        <button onclick="exitCar()">Exit Car</button>
+    </div>
+
+    <div class="card">
+        <h2>Parking Fee</h2>
+        <input type="number" id="hours" placeholder="Hours">
+        <button onclick="calculateFee()">Calculate Fee</button>
+        <p id="fee"></p>
+    </div>
+
+    <div class="card">
+        <h2>Current Floor</h2>
+        <h3 id="floor">1</h3>
+        <button onclick="upFloor()">Next Floor</button>
+        <button onclick="downFloor()">Previous Floor</button>
+    </div>
+
+    <div class="card">
+        <h2>Vehicle Weight</h2>
+        <h3 id="weight">0 kg</h3>
+        <button onclick="increaseWeight()">+10 kg</button>
+        <button onclick="decreaseWeight()">-10 kg</button>
+    </div>
+
+    <div class="card">
+        <h2>Gate Control</h2>
+        <button onclick="openGate()">Open Gate</button>
+        <button onclick="closeGate()">Close Gate</button>
+        <p id="gate"></p>
+    </div>
+
+    <div class="card">
+        <h2>Emergency</h2>
+        <button onclick="stop()">Emergency Stop</button>
+        <button onclick="alarm()">Alarm</button>
+        <p id="status"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
